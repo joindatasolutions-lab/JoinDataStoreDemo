@@ -1,0 +1,65 @@
+[
+  {
+    "id": "P001",
+    "nombre": "Jean de Mujer",
+    "precio": 50000,
+    "tallas": "23 a 32",
+    "imagen": "images/jean 1.png"
+  },
+  {
+    "id": "P002",
+    "nombre": "Jean de Hombre",
+    "precio": 130000,
+    "tallas": "23 a 32",
+    "imagen": "images/jean 2.png"
+  },
+  {
+    "id": "P003",
+    "nombre": "Jean",
+    "precio": 130000,
+    "tallas": "23 a 32",
+    "imagen": "images/jean 3.png"
+  },
+  {
+    "id": "P004",
+    "nombre": "Tenis",
+    "precio": 130000,
+    "tallas": "23 a 26",
+    "imagen": "images/tenis 1.png"
+  },
+   {
+    "id": "P005",
+    "nombre": "Tenis",
+    "precio": 130000,
+    "tallas": "23 a 26",
+    "imagen": "images/tenis 2.png"
+  },
+  {
+    "id": "P006",
+    "nombre": "Tenis",
+    "precio": 140000,
+    "tallas": "28 a 33",
+    "imagen": "images/tenis 3.png"
+  },
+  {
+    "id": "P007",
+    "nombre": "Juguete 1",
+    "precio": 130000,
+    "tallas": "25 a 33 (entrega en 15 días)",
+    "imagen": "images/juguete 1.png"
+  },
+  {
+    "id": "P008",
+    "nombre": "Juguete 2",
+    "precio": 90000,
+    "tallas": "26 a 33",
+    "imagen": "images/juguete 2.png"
+  },
+  {
+    "id": "P009",
+    "nombre": "Juguete 3",
+    "precio": 1500,
+    "tallas": "Colores surtidos",
+    "imagen": "images/juguete 3.png"
+  }
+]
